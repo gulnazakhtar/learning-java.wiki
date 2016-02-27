@@ -78,7 +78,8 @@ Example of parameterized constructor
 
 **QNO5: What are access modifiers in java?**
 
-There are two types of modifiers in java :
+There are two types of modifiers in java
+
 **1: public access modifier**
 
          Fields, methods and constructors declared public  within a public class are visible to any class in the Java program, whether these classes are in the same package or in another package.
